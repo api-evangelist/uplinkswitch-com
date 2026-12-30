@@ -111,16 +111,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [UplinkSwitch Agentic Access](https://apis.io/agentic-access/uplinkswitch-com/uplinkswitch-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (49)
 
 The data models the API reads and writes.
 
+- [AuthKeyExchange](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-auth-key-exchange/)
+- [AuthKeyExchanged](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-auth-key-exchanged/)
+- [Batch](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-batch/)
+- [BatchFile](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-batch-file/)
+- [BillingDetails](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-billing-details/)
 - [Catalog](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-catalog/)
 - [ChatCompletionRequest](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-chat-completion-request/)
+- [EstimateRequest](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-estimate-request/)
+- [EstimateResponse](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-estimate-response/)
+- [ExportCreate](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-export-create/)
+- [ExportDestination](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-export-destination/)
+- [ExportDestinationDetail](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-export-destination-detail/)
+- [ExportPatch](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-export-patch/)
+- [Generation](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-generation/)
+- [GenerationList](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-generation-list/)
+- [GenerationQuote](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-generation-quote/)
+- [GenerationRequest](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-generation-request/)
+- [Guardrails](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-guardrails/)
+- [GuardrailsEnvelope](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-guardrails-envelope/)
+- [ImageGenerationRequest](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-image-generation-request/)
+- [ImageGenerationResponse](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-image-generation-response/)
+- [Invoice](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-invoice/)
 - [KeyCreate](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-key-create/)
 - [KeyPatch](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-key-patch/)
-- [MessagesRequest](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-messages-request/)
-- [StatusFeed](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-status-feed/)
+- [McpCallList](https://apis.io/schemas/uplinkswitch-com/uplinkswitch-com-mcp-call-list/)
+- …and 24 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -180,23 +200,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 75.1** — exemplar · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 67.2** — exemplar · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 83.3 |
-| Contract quality | 71.2 |
-| Contract governance | 79.1 |
-| Operational transparency | 75.7 |
-| Developer ergonomics | 69.1 |
-| Access clarity | 65.5 |
+| Contract quality | 74.3 |
+| Contract governance | 22.0 |
+| Operational transparency | 78.6 |
+| Developer ergonomics | 55.2 |
+| Access clarity | 68.1 |
 
-**Agent readiness 49.7** — agent-ready (gated down from agent-native)
+**Agent readiness 45.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
